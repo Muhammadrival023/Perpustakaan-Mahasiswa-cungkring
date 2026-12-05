@@ -1,0 +1,17 @@
+{
+  "name": "perpustakaan-mahasiswa-cungkring",
+  "version": 1,
+  "updatedAt": "2026-12-05",
+  "description": "Pusat data RAG Quranica AI",
+  "counts": {
+    "books": 40,
+    "rujukanLinks": 5,
+    "portalJurnalLinks": 2,
+    "chunks": 4
+  },
+  "files": {
+    "books": "data/books.json",
+    "rujukan": "data/rujukan.json",
+    "chunks": "data/chunks.json"
+  }
+}

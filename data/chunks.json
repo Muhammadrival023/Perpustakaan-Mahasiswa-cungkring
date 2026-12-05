@@ -1,0 +1,59 @@
+[
+  {
+    "id": "tajwid-idgham-syamsiyah",
+    "title": "Idgham Syamsiyah dan Idzhar Qamariyah",
+    "category": "Tajwid",
+    "tags": [
+      "tajwid",
+      "idgham",
+      "syamsiyah",
+      "qamariyah",
+      "alif-lam"
+    ],
+    "source": "Matan Tuhfatul Athfal",
+    "text": "Alif lam bertemu huruf syamsiyah (14 huruf: ta, tsa, dal, dzal, ra, za, sin, syin,\nshad, dhad, tha, zha, lam, nun) dibaca **idgham syamsiyah**: lam tidak dibaca,\nhuruf sesudahnya bertasydid. Contoh: اَلرَّحْمٰنِ dibaca \"ar-Rahman\", bukan \"al-Rahman\".\n\nAlif lam bertemu huruf qamariyah (14 huruf: hamzah, ba, jim, ha, kha, 'ain, ghain,\nfa, qaf, kaf, mim, wawu, ha, ya) dibaca **idzhar qamariyah**: lam dibaca jelas\ndengan sukun. Contoh: اَلْحَمْدُ dibaca \"al-Hamdu\".\n\nCara mengingat huruf syamsiyah: awal tiap kata pada bait \"thib, tsumma shalli\nrahman, tafuz, dhif, dza ni'am, da' su'a zhan, zur syarifa lil karam\". Sisanya\nadalah huruf qamariyah, dirangkum dalam kalimat \"ibghi hajjaka wa khaf 'aqimahu\".",
+    "doc": "docs/chunks/tajwid-idgham-syamsiyah.md"
+  },
+  {
+    "id": "tajwid-mad-thabii",
+    "title": "Mad Thabi'i dan Cabang Mad Far'i",
+    "category": "Tajwid",
+    "tags": [
+      "tajwid",
+      "mad",
+      "mad-thabii",
+      "mad-fari"
+    ],
+    "source": "Matan Tuhfatul Athfal",
+    "text": "**Mad thabi'i** adalah mad asal: alif sesudah fathah, wawu sukun sesudah dhammah,\ndan ya' sukun sesudah kasrah. Panjangnya 2 harakat, tidak boleh kurang atau lebih.\nContoh: قَالَ (qaala), يَقُوْلُ (yaquulu), قِيْلَ (qiila).\n\nBila sesudah huruf mad ada hamzah atau sukun, mad berubah menjadi **mad far'i**:\n\n- Mad wajib muttashil: mad + hamzah dalam satu kata, 4-5 harakat (contoh: جَاءَ).\n- Mad jaiz munfashil: mad di akhir kata + hamzah di awal kata berikut, 2/4/5 harakat.\n- Mad lazim: mad + sukun asli, 6 harakat (contoh: الْحَاقَّةُ, الٓمٓ).\n- Mad 'aridh lissukun: mad + sukun karena waqaf, 2/4/6 harakat.\n- Mad lin: wawu/ya' sukun sesudah fathah, lalu waqaf, 2/4/6 harakat.\n\nKesalahan umum: memanjangkan mad thabi'i lebih dari 2 harakat, atau memendekkan\nmad lazim. Keduanya termasuk lahn khafi (kesalahan samar) yang merusak keindahan\nbacaan meski tidak mengubah makna.",
+    "doc": "docs/chunks/tajwid-mad-thabii.md"
+  },
+  {
+    "id": "tajwid-makhraj-lima-sektor",
+    "title": "Lima Sektor Makhraj Huruf",
+    "category": "Tajwid",
+    "tags": [
+      "tajwid",
+      "makhraj",
+      "huruf",
+      "jazariyah"
+    ],
+    "source": "Matan Al-Jazariyah",
+    "text": "Makhraj adalah tempat keluarnya huruf. Menurut Matan Al-Jazariyah ada 17 makhraj\nyang dikelompokkan ke dalam 5 sektor global:\n\n1. **Al-Jauf** (rongga mulut dan tenggorokan): huruf madd — alif, wawu, ya'.\n2. **Al-Halq** (tenggorokan): hamzah, ha', 'ain, ha (pedas), ghain, kha.\n   Terbagi tiga: pangkal (hamzah, ha'), tengah ('ain, ha pedas), ujung (ghain, kha).\n3. **Al-Lisan** (lidah): 10 makhraj untuk 18 huruf — qaf, kaf, jim, syin, ya',\n   dhad, lam, nun, ra', tha, dal, ta, shad, za, sin, zha, dzal, tsa.\n4. **Asy-Syafatain** (dua bibir): fa' (gigi seri atas + bibir bawah), ba', mim, wawu.\n5. **Al-Khaisyum** (pangkal hidung): ghunnah pada nun dan mim bertasydid.\n\nKesalahan makhraj termasuk lahn jali (kesalahan jelas) bila mengubah huruf,\nmisalnya membaca 'ain menjadi hamzah. Latih tiap sektor terpisah sebelum\nmenggabungkan ke dalam ayat.",
+    "doc": "docs/chunks/tajwid-makhraj-lima-sektor.md"
+  },
+  {
+    "id": "ulumul-quran-makki-madani",
+    "title": "Makkiyah dan Madaniyah",
+    "category": "Ulumul Qur'an",
+    "tags": [
+      "ulumul-quran",
+      "makkiyah",
+      "madaniyah",
+      "surah"
+    ],
+    "source": "Ulumul Qur'an — pengantar",
+    "text": "Surah **Makkiyah** diturunkan sebelum hijrah (di Makkah, 13 tahun), sedangkan\nsurah **Madaniyah** diturunkan setelah hijrah (di Madinah, 10 tahun). Pembagian\nini berdasarkan waktu, bukan tempat turun semata — ada ayat Madaniyah yang turun\ndi Makkah (misalnya saat Fathu Makkah).\n\nCiri umum Makkiyah: ayat pendek, banyak sumpah (والضحى, والفجر), tema tauhid,\nhari akhir, kisah nabi terdahulu, dan tantangan kepada musyrikin. Contoh:\nAl-Fatihah, Al-Ikhlas, Al-Mulk, Al-Muzzammil.\n\nCiri umum Madaniyah: ayat panjang, banyak seruan \"ya ayyuhalladzina amanu\",\ntema hukum (shalat, zakat, puasa, haji, muamalah, jihad), dan penjelasan\ntentang munafik serta ahli kitab. Contoh: Al-Baqarah, An-Nisa', Al-Ma'idah.\n\nMengetahui status Makkiyah/Madaniyah membantu memahami konteks ayat sebelum\nmenafsirkan dan menerapkannya — kaidah penting dalam tafsir dan ushul fiqh.",
+    "doc": "docs/chunks/ulumul-quran-makki-madani.md"
+  }
+]
